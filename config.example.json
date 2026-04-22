@@ -1,0 +1,30 @@
+{
+  "connection": {
+    "type": "tcp",
+    "host": "192.168.10.10",
+    "port": 502,
+    "timeout_seconds": 1.0
+  },
+  "registers": [
+    {
+      "name": "PowerSetPoint",
+      "slave_id": 1,
+      "address": 54302,
+      "function_code": 3,
+      "count": 1,
+      "data_type": "int16",
+      "scale": 0.1,
+      "interval_seconds": 1.0
+    },
+    {
+      "name": "TotalActivePower",
+      "slave_id": 1,
+      "address": 54305,
+      "function_code": 3,
+      "count": 1,
+      "data_type": "int16",
+      "scale": 0.1,
+      "interval_seconds": 5.0
+    }
+  ]
+}
